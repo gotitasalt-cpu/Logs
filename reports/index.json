@@ -5,9 +5,38 @@
   "glassSurfaces": false,
   "generator": {
     "app": "axibridge",
-    "version": "3.22.12"
+    "version": "3.25.0"
   },
   "entries": [
+    {
+      "id": "20261213-010035-0y7q",
+      "title": "Gold Footman",
+      "commanders": [
+        "Gold Footman"
+      ],
+      "guild": {
+        "id": "8160509F-4363-EE11-81AC-95DFE50946EB",
+        "name": "Are U",
+        "tag": "Dumb"
+      },
+      "dateStart": "2026-12-13T04:00:35.000Z",
+      "dateEnd": "2026-12-13T04:58:39.778Z",
+      "dateLabel": "13-12-2026, 1:00:35 a. m. - 13-12-2026, 1:58:39 a. m.",
+      "url": "https://gotitasalt-cpu.github.io/Logs/?report=20261213-010035-0y7q",
+      "publishedBy": "gotitasalt-cpu",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "Edge of the Mists",
+            "value": 14,
+            "color": "#64748b"
+          }
+        ],
+        "avgSquadSize": 5,
+        "avgEnemySize": 5
+      }
+    },
     {
       "id": "20261108-011444-twcl",
       "title": "Supcalus",

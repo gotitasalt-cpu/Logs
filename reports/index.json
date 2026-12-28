@@ -5,9 +5,39 @@
   "glassSurfaces": false,
   "generator": {
     "app": "axibridge",
-    "version": "3.25.0"
+    "version": "3.35.0"
   },
   "entries": [
+    {
+      "id": "20261228-011727-f34i",
+      "title": "Evade Frames, Satitög",
+      "commanders": [
+        "Evade Frames",
+        "Satitög"
+      ],
+      "guild": {
+        "id": "8160509F-4363-EE11-81AC-95DFE50946EB",
+        "name": "Are U",
+        "tag": "Dumb"
+      },
+      "dateStart": "2026-12-28T04:17:27.000Z",
+      "dateEnd": "2026-12-28T04:54:44.595Z",
+      "dateLabel": "28-12-2026, 1:17:27 a. m. - 28-12-2026, 1:54:44 a. m.",
+      "url": "https://gotitasalt-cpu.github.io/Logs/?report=20261228-011727-f34i",
+      "publishedBy": "gotitasalt-cpu",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "Edge of the Mists",
+            "value": 19,
+            "color": "#64748b"
+          }
+        ],
+        "avgSquadSize": 5,
+        "avgEnemySize": 5
+      }
+    },
     {
       "id": "20261213-010035-0y7q",
       "title": "Gold Footman",
